@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: #ffe6ee;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: #e6005c;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 250px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #e6005c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
